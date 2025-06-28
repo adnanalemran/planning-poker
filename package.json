@@ -23,10 +23,10 @@
     "web-vitals": "^1.0.1"
   },
   "scripts": {
-    "start": "vite",
-    "build": "tsc && vite build",
+    "start": "node init && vite",
+    "build": "node init && tsc && vite build",
     "serve": "vite preview",
-    "start:emulator": "firebase emulators:start --only firestore --project demo",
+    "start:emulator": "node init && firebase emulators:start --only firestore --project demo",
     "test": "jest",
     "lint": "eslint .",
     "eject": "react-scripts eject"
